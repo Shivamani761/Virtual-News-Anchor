@@ -113,10 +113,7 @@ Virtual-News-Anchor/
 - Do not use this project to impersonate real people or spread misleading content.
 - Label generated videos as AI-generated when sharing them.
 
-## 📄 License and Credits
 
-- Wav2Lip is released for **personal, research and non-commercial use**. Review [its license](https://github.com/Rudrabha/Wav2Lip#license-and-citation) before any commercial use.
-- Based on: K R Prajwal, Rudrabha Mukhopadhyay, Vinay Namboodiri and C V Jawahar, *"A Lip Sync Expert Is All You Need for Speech to Lip Generation In The Wild"*, ACM Multimedia 2020.
 
 ---
 
